@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "terminalbased",
+      "type": "shell",
+      "command": "gcc",
+      "args": [
+        "-I${workspaceFolder}",
+        "${workspaceFolder}/src/terminal.c",
+        "-o",
+        "${workspaceFolder}/build/program"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}
